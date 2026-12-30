@@ -1,0 +1,5 @@
+flink-doris-connector/dependency-reduced-pom.xml
+flink-doris-connector/output/
+flink-doris-connector/target/
+flink-doris-connector/pom.xml.releaseBackup
+flink-doris-connector/release.properties
